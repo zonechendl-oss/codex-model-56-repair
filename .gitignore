@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# PowerShell and editor noise
+*.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
